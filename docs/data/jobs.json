@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:32+00:00",
+ "updated": "2026-11-29T19:53+00:00",
  "jobs": [
   {
    "id": "d00152c2569d",
@@ -1528,23 +1528,6 @@
    "applicants": null,
    "summary": "Hay QAs que encuentran bugs, y hay QAs que evitan que existan. Buscamos a los segundos 🐞 Abrimos vacante para QA Manual Senior, 100% remoto 🌎 Vas a estar en el proyecto desde la definición de requisitos hasta la salida a producción, no solo al final. 🛠 Qué vas a hacer: 🧪 Diseñar planes y casos de prueba 📱 Hacer testing",
    "curated": false
-  },
-  {
-   "id": "fcdf35f87b4a",
-   "title": "User Acceptance Test Engineer",
-   "company": "Booming Games",
-   "location": "Pressig",
-   "source": "Arbeitnow",
-   "family": "qa",
-   "score": 61,
-   "salary": "",
-   "url": "https://www.arbeitnow.com/jobs/companies/booming-games/user-acceptance-test-engineer-pressig-155748",
-   "apply_email": "",
-   "posted": "2026-10-29",
-   "found": "2026-10-29",
-   "summary": "<h2>About the role</h2> <p>We are looking for an iGaming specialist who is passionate about testing our fabulous Casino Games and being the “voice of quality” for our products.</p> <h2>Responsibilities</h2> <ul> <li>Analyse users’ stories, use cases and requirements for validity and feasibility.</li> <li>Develop and re",
-   "curated": false,
-   "applicants": null
   },
   {
    "id": "2197e50ecc80",
