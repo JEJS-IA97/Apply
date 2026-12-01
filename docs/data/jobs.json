@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:53+00:00",
+ "updated": "2026-12-01T00:52+00:00",
  "jobs": [
   {
    "id": "d00152c2569d",
@@ -1986,23 +1986,6 @@
     }
    ],
    "curated": true
-  },
-  {
-   "id": "4b5338333e47",
-   "title": "QA Engineer - Manual & Automation",
-   "company": "Sonatafy Technology",
-   "location": "Colombia",
-   "source": "Himalayas",
-   "family": "qa",
-   "score": 55,
-   "salary": "",
-   "url": "https://himalayas.app/companies/sonatafy-technology/jobs/qa-engineer-manual-automation?utm_source=api",
-   "apply_email": "",
-   "posted": "2026-10-31",
-   "found": "2026-10-31",
-   "summary": "THIS OPENING IS AVAILABLE FOR CANDIDATES IN LATIN AMERICA, NOT LIMITED TO ONLY COLOMBIA.",
-   "curated": false,
-   "applicants": null
   },
   {
    "id": "3255f1bc9b8b",
