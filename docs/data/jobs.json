@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:52+00:00",
+ "updated": "2026-12-02T09:58+00:00",
  "jobs": [
   {
    "id": "d00152c2569d",
@@ -1777,6 +1777,23 @@
    "curated": true
   },
   {
+   "id": "f763d0cb1f7c",
+   "title": "Were Hiring: Founding Implementations Engineer  LATAM  Full-Time",
+   "company": "Ofertas para Devs en Colombia",
+   "location": "Remote",
+   "source": "Telegram",
+   "family": "qa",
+   "score": 57,
+   "salary": "",
+   "url": "https://t.me/remotejobscol/5900",
+   "apply_email": "maria@goldmediatech.com",
+   "posted": "2026-12-01",
+   "found": "2026-12-02",
+   "applicants": null,
+   "summary": "🚀 We’re Hiring: Founding Implementations Engineer | #LATAM | Full-Time Are you a hands-on problem solver who enjoys building technical solutions, working directly with customers, and exploring how AI can transform education? We're looking for a Founding Implementations Engineer to lead the deployment of AI-powered lear",
+   "curated": false
+  },
+  {
    "id": "9a2b3da62b59",
    "title": "UI Designer - Casual Games (Freelance Remote)",
    "company": "SOFTGAMES",
@@ -1889,23 +1906,6 @@
    "found": "2026-11-04",
    "applicants": null,
    "curated": true
-  },
-  {
-   "id": "c26d9e2e5ba8",
-   "title": "Canadian job & contract leads (any duration), I'm not affiliated with any of these companies: Aviva Canada is hiring a Cybersecurity Advisor",
-   "company": "",
-   "location": "Remote",
-   "source": "Mastodon",
-   "family": "frontend",
-   "score": 56,
-   "salary": "",
-   "url": "https://aus.social/@gMoon/117538096696766280",
-   "apply_email": "",
-   "posted": "2026-10-31",
-   "found": "2026-11-01",
-   "summary": "Canadian job & contract leads (any duration), I'm not affiliated with any of these companies: Aviva Canada is hiring a Cybersecurity Advisor in Markham, Ontario. Salary range is $80,000 to $105,000. Apply at https:// aviva.wd1.myworkdayjobs.com/en -US/External/job/Cybersecurity-Advisor_R-173233 . Blue Ant Media is hiri",
-   "curated": false,
-   "applicants": null
   },
   {
    "id": "a24d7dcb9e80",
