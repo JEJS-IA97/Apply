@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:58+00:00",
+ "updated": "2026-12-03T14:23+00:00",
  "jobs": [
   {
    "id": "d00152c2569d",
@@ -56,6 +56,40 @@
    "applicants": null
   },
   {
+   "id": "28db2ee67918",
+   "title": "Estamos contratando Desarrollador Frontend Angular  100 Remoto",
+   "company": "Trabajo Remoto - Empleoverse 🌎",
+   "location": "Remote",
+   "source": "Telegram",
+   "family": "qa",
+   "score": 88,
+   "salary": "",
+   "url": "https://t.me/vacantesremotasempleoverse/1875",
+   "apply_email": "diana.cruz@ids-global.com",
+   "posted": "2026-12-02",
+   "found": "2026-12-03",
+   "applicants": null,
+   "summary": "🚀 ¡Estamos contratando! Desarrollador Frontend Angular | 100% Remoto En IDS Comercial buscamos talento especializado en Angular para participar en un proyecto de migración y modernización de aplicaciones hacia Angular 18. 💻 Modalidad: 100% remota. 🇲🇽 Ubicación: Mexico 🕘 Horario: Lunes a viernes de 9:00 a 18:00 hrs, con",
+   "curated": false
+  },
+  {
+   "id": "d74f1e9a64d6",
+   "title": "Hiring  𝗦𝗿. 𝗙𝘂𝗹𝗹𝘀𝘁𝗮𝗰𝗸 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿  Oportunidades Exclusivas para Profesionales LATAM",
+   "company": "Trabajo Remoto - Empleoverse 🌎",
+   "location": "Remote",
+   "source": "Telegram",
+   "family": "qa",
+   "score": 88,
+   "salary": "",
+   "url": "https://t.me/vacantesremotasempleoverse/1874",
+   "apply_email": "ivan.badilla@ifit-solutions.com",
+   "posted": "2026-12-02",
+   "found": "2026-12-03",
+   "applicants": null,
+   "summary": "🚀 Hiring | 𝗦𝗿. 𝗙𝘂𝗹𝗹𝘀𝘁𝗮𝗰𝗸 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 | Oportunidades Exclusivas para Profesionales LATAM Si te especializas en: -OAuth2, Authorization Code Flow y OpenID Connect (indispensable y excluyente) - .NET y Angular -Diseño de APIs REST -Arquitecturas orientadas a eventos -Azure Cloud Services y CI/CD 📌 Experiencia sólida en OAu",
+   "curated": false
+  },
+  {
    "id": "f7a60e5a6442",
    "title": "QA UX/UI Specialist",
    "company": "DevUps",
@@ -87,6 +121,23 @@
    ],
    "curated": true,
    "applicants": null
+  },
+  {
+   "id": "26e2acb7f20f",
+   "title": "QA Automation Engineer",
+   "company": "Bridgenext",
+   "location": "Argentina",
+   "source": "LinkedIn",
+   "family": "qa",
+   "score": 87,
+   "salary": "",
+   "url": "https://www.linkedin.com/jobs/view/4496933325",
+   "apply_email": "",
+   "posted": "2026-12-02",
+   "found": "2026-12-03",
+   "applicants": 26,
+   "summary": "Company Overview At Bridgenext, we engineer Growth Operating Systems. Most enterprises have spent millions on their revenue stack and still aren't seeing the growth they expected.They have tools that function, but no system that wins. We help growth-hungry companies close that gap by turning fragmented platforms, siloe",
+   "curated": false
   },
   {
    "id": "d660bef1eefd",
@@ -1388,6 +1439,23 @@
    "applicants": null
   },
   {
+   "id": "f3b538ed250b",
+   "title": "Product Designer",
+   "company": "Grape Health",
+   "location": "Zürich",
+   "source": "Arbeitnow",
+   "family": "design",
+   "score": 64,
+   "salary": "",
+   "url": "https://www.arbeitnow.ch/jobs/companies/grape-health/product-designer-zurich-70746",
+   "apply_email": "",
+   "posted": "2026-12-03",
+   "found": "2026-12-03",
+   "applicants": null,
+   "summary": "<div><span style=\"font-size: 18px;\">🍇<strong> About grape:&nbsp;</strong></span></div> <div>&nbsp;</div> <div><span style=\"font-size: 16px;\">Our entrepreneurial spirit drives us in what we do and what we are passionate about. Our mission is to become the premier health partner in the insurance business. Recognising the",
+   "curated": false
+  },
+  {
    "id": "c883753fcb19",
    "title": "En Harguin estamos buscando un/a Diseñador/a Gráfico/a para Redes Sociales",
    "company": "Trabajo Remoto - Empleoverse 🌎",
@@ -1729,6 +1797,23 @@
    ],
    "curated": true,
    "applicants": 30
+  },
+  {
+   "id": "a168569dc18e",
+   "title": "Hola Red Feliz Inicio de Semana. 𝐍𝐮𝐞𝐯𝐚 𝐕𝐚𝐜𝐚𝐧𝐭𝐞",
+   "company": "Trabajo Remoto - Empleoverse 🌎",
+   "location": "Remote",
+   "source": "Telegram",
+   "family": "admin",
+   "score": 58,
+   "salary": "",
+   "url": "https://t.me/vacantesremotasempleoverse/1857",
+   "apply_email": "",
+   "posted": "2026-12-02",
+   "found": "2026-12-03",
+   "applicants": null,
+   "summary": "Hola Red! Feliz Inicio de Semana. 𝐍𝐮𝐞𝐯𝐚 𝐕𝐚𝐜𝐚𝐧𝐭𝐞! En TIMS nos encontramos en la búsqueda de un/a Data Entry con especialización en el sector de dermocosmética, cosmética o parafarmacia para sumarse a un proyecto dinámico y de alta precisión. 🧴📊 Buscamos a un perfil meticuloso, ágil y con experiencia comprobable gestiona",
+   "curated": false
   },
   {
    "id": "1cb490abc2e5",
