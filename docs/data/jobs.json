@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:23+00:00",
+ "updated": "2026-12-04T20:16+00:00",
  "jobs": [
   {
    "id": "d00152c2569d",
@@ -222,6 +222,23 @@
    "found": "2026-11-03",
    "applicants": null,
    "curated": true
+  },
+  {
+   "id": "0f38185b976c",
+   "title": "QA Analyst, Console",
+   "company": "Keeper Security",
+   "location": "Remote, US",
+   "source": "WeWorkRemotely",
+   "family": "qa",
+   "score": 81,
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console",
+   "apply_email": "",
+   "posted": "2026-12-03",
+   "found": "2026-12-04",
+   "applicants": null,
+   "summary": "Headquarters: Remote, US Keeper Security is hiring an experienced QA Analyst to join our Console team and help ensure the quality, reliability and usability of Keeper’s enterprise Admin Console applications. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dor",
+   "curated": false
   },
   {
    "id": "6b6d3ecfb628",
@@ -705,6 +722,23 @@
    ],
    "curated": true,
    "applicants": null
+  },
+  {
+   "id": "064d2a211467",
+   "title": "En Lumina Software estamos buscando talento especializado en desarrollo frontend con Next.js, React y Drupal.",
+   "company": "Trabajo Remoto - Empleoverse 🌎",
+   "location": "Remote",
+   "source": "Telegram",
+   "family": "frontend",
+   "score": 74,
+   "salary": "",
+   "url": "https://t.me/vacantesremotasempleoverse/1897",
+   "apply_email": "sofia@lso.mx",
+   "posted": "2026-12-03",
+   "found": "2026-12-04",
+   "applicants": null,
+   "summary": "💻 En Lumina Software estamos buscando talento especializado en desarrollo frontend con Next.js, React y Drupal. 💻 Vacante: Desarrollador Next.js y Drupal 📍 Ubicación: México 🏠 Modalidad: Remota 🕒 Tiempo completo Si tienes 3+ años de experiencia en desarrollo frontend con Next.js y Drupal, esta oportunidad puede ser par",
+   "curated": false
   },
   {
    "title": "Social Media Manager",
@@ -1862,6 +1896,40 @@
    "curated": true
   },
   {
+   "id": "079d99cf1739",
+   "title": "PROGRAMADOR DE ADMISIONES  100 REMOTO LATAM",
+   "company": "Trabajo Remoto - Empleoverse 🌎",
+   "location": "Remote",
+   "source": "Telegram",
+   "family": "qa",
+   "score": 57,
+   "salary": "",
+   "url": "https://t.me/vacantesremotasempleoverse/1890",
+   "apply_email": "Joserojas032@outlook.com",
+   "posted": "2026-12-03",
+   "found": "2026-12-04",
+   "applicants": null,
+   "summary": "PROGRAMADOR DE ADMISIONES | 100% REMOTO LATAM 🚀🌎 Empresa en expansión en el sector de Educación Superior y Liderazgo, busca a su primer Programador de Admisiones, reportando directamente al Head of Sales. Serás el primer contacto humano con potenciales participantes, impulsando el crecimiento del equipo comercial en un",
+   "curated": false
+  },
+  {
+   "id": "14154f84626e",
+   "title": "Buscamos Partner Content Specialist (Italiano Avanzado)",
+   "company": "Trabajo Remoto - Empleoverse 🌎",
+   "location": "Remote",
+   "source": "Telegram",
+   "family": "qa",
+   "score": 57,
+   "salary": "",
+   "url": "https://t.me/vacantesremotasempleoverse/1886",
+   "apply_email": "vanessa.brito@wearetims.com",
+   "posted": "2026-12-03",
+   "found": "2026-12-04",
+   "applicants": null,
+   "summary": "🚀 ¡Buscamos Partner Content Specialist (Italiano Avanzado)! 🚀 ¿Te apasiona la gestión de contenidos, la atención al detalle y quieres formar parte de un entorno internacional en remoto? ¡Esta oportunidad es para ti! 🌍 📌 ¿De qué se trata el rol? Buscamos un Partner Content Specialist dinámico y enfocado en la excelencia",
+   "curated": false
+  },
+  {
    "id": "f763d0cb1f7c",
    "title": "Were Hiring: Founding Implementations Engineer  LATAM  Full-Time",
    "company": "Ofertas para Devs en Colombia",
@@ -1944,6 +2012,23 @@
    "found": "2026-11-04",
    "applicants": null,
    "summary": "Playwright and Cypress automation for web apps",
+   "curated": false
+  },
+  {
+   "id": "9257fbcec5c7",
+   "title": "QA Engineer",
+   "company": "nice",
+   "location": "Remote",
+   "source": "Arbeitnow",
+   "family": "qa",
+   "score": 56,
+   "salary": "",
+   "url": "https://www.arbeitnow.nl/jobs/companies/nice/qa-engineer-77273",
+   "apply_email": "",
+   "posted": "2026-12-04",
+   "found": "2026-12-04",
+   "applicants": null,
+   "summary": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will l",
    "curated": false
   },
   {
