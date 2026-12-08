@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:08+00:00",
+ "updated": "2026-12-08T23:00+00:00",
  "jobs": [
   {
    "id": "d00152c2569d",
@@ -479,6 +479,23 @@
     }
    ],
    "curated": true
+  },
+  {
+   "id": "e6abd6f1b629",
+   "title": "Frontend Developer - Angular / React (Mid-Level)",
+   "company": "capco",
+   "location": "Remote",
+   "source": "Arbeitnow",
+   "family": "frontend",
+   "score": 75,
+   "salary": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/frontend-developer-angular-react-mid-level-84805",
+   "apply_email": "",
+   "posted": "2026-12-08",
+   "found": "2026-12-08",
+   "applicants": null,
+   "summary": "&lt;h1&gt;Frontend Developer – Angular / React (Mid-Level)&lt;/h1&gt; &lt;p&gt;&lt;strong&gt;Location:&lt;/strong&gt; Glasgow (Hybrid) | &lt;strong&gt;Practice Area:&lt;/strong&gt; Technology &amp;amp; Engineering | &lt;strong&gt;Type:&lt;/strong&gt; Permanent&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Bring modern web applicati",
+   "curated": false
   },
   {
    "id": "3ee38d7de8b3",
