@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:08+00:00",
+ "updated": "2026-12-11T05:08+00:00",
  "jobs": [
   {
    "id": "d00152c2569d",
@@ -1045,6 +1045,23 @@
    "applicants": null
   },
   {
+   "id": "18425eb19425",
+   "title": "Software Engineer (React Native)",
+   "company": "Hargreaves Lansdown",
+   "location": "Bristol",
+   "source": "Arbeitnow",
+   "family": "frontend",
+   "score": 66,
+   "salary": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/software-engineer-react-native-bristol-440967",
+   "apply_email": "",
+   "posted": "2026-12-11",
+   "found": "2026-12-11",
+   "applicants": null,
+   "summary": "<h1>HELP US SHAPE THE FUTURE</h1><p style=\"min-height:1.5em\">There’s never been a more exciting time to join HL. We’re looking for a <strong>Software Engineer – Dealing Journeys</strong> to support our bold ambition to become the UK’s premier investment and savings platform, all in service of our purpose to help Britai",
+   "curated": false
+  },
+  {
    "id": "903bb1f1b623",
    "title": "Oportunidad para dar tus primeros pasos en Diseño UX/UI (Part-time  Remoto  USD)",
    "company": "Trabajo Remoto - Empleoverse 🌎",
@@ -1675,6 +1692,23 @@
    "curated": true
   },
   {
+   "id": "938cc13de2a0",
+   "title": "Product Designer",
+   "company": "Swarmaero",
+   "location": "Remote",
+   "source": "Arbeitnow",
+   "family": "design",
+   "score": 57,
+   "salary": "",
+   "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-product-designer-18890",
+   "apply_email": "",
+   "posted": "2026-12-10",
+   "found": "2026-12-11",
+   "applicants": null,
+   "summary": "<p style=\"min-height:1.5em\">Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command &amp; Control software to mobilize swarms",
+   "curated": false
+  },
+  {
    "id": "079d99cf1739",
    "title": "PROGRAMADOR DE ADMISIONES  100 REMOTO LATAM",
    "company": "Trabajo Remoto - Empleoverse 🌎",
@@ -1740,40 +1774,6 @@
    "found": "2026-11-21",
    "applicants": null,
    "summary": "<p><span style=\"color:#000000\">We’re looking for a </span><strong><span style=\"color:#000000\">UI designer</span></strong><span style=\"color:#000000\"> who loves casual games. You know what makes a game feel intuitive and fun to play, and you can turn that into clean, good-looking UI. You’ll be assisting the SOHO Art tea",
-   "curated": false
-  },
-  {
-   "id": "9a875e118b8f",
-   "title": "🔥 Hiring Alert! | Quality Reviewer, Employer & Saver Services (Spanish/English) $5 USD/hr, remote, full-time quality ownership ✅ Scoring cal",
-   "company": "",
-   "location": "Remote",
-   "source": "Mastodon",
-   "family": "qa",
-   "score": 57,
-   "salary": "",
-   "url": "https://mastodon.social/@nearskill/117593564508423610",
-   "apply_email": "",
-   "posted": "2026-11-10",
-   "found": "2026-11-10",
-   "applicants": null,
-   "summary": "🔥 Hiring Alert! | Quality Reviewer, Employer & Saver Services (Spanish/English) $5 USD/hr, remote, full-time quality ownership ✅ Scoring calls and tickets against client standards daily ✅ Auditing other reviewers and calibrating scores What got you into QA work in the first place? 👉 Apply here: https:// nearskill.in/jo",
-   "curated": false
-  },
-  {
-   "id": "997dde808075",
-   "title": "BÚSQUEDA ABIERTA: Partner Content Specialist (Italiano Avanzado)",
-   "company": "Trabajo Remoto - Empleoverse 🌎",
-   "location": "Remote",
-   "source": "Telegram",
-   "family": "qa",
-   "score": 57,
-   "salary": "",
-   "url": "https://t.me/vacantesremotasempleoverse/1650",
-   "apply_email": "vanessa.brito@wearetims.com",
-   "posted": "2026-11-10",
-   "found": "2026-11-10",
-   "applicants": null,
-   "summary": "🚀 ¡BÚSQUEDA ABIERTA: Partner Content Specialist (Italiano Avanzado)! 🚀 📌 ¿De qué se trata el rol? Buscamos un Partner Content Specialist para gestionar el onboarding operativo, la calidad de catálogo y el soporte a comercios aliados. 📍 Modalidad: 100% Remoto 💵 Compensación: Pago en USD (Contractor vía Ontop) ⏰ Horario:",
    "curated": false
   },
   {
