@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:08+00:00",
+ "updated": "2026-12-12T05:00+00:00",
  "jobs": [
   {
    "id": "d00152c2569d",
@@ -221,6 +221,23 @@
    "found": "2026-12-04",
    "applicants": null,
    "summary": "Headquarters: Remote, US Keeper Security is hiring an experienced QA Analyst to join our Console team and help ensure the quality, reliability and usability of Keeper’s enterprise Admin Console applications. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dor",
+   "curated": false
+  },
+  {
+   "id": "9da29908a506",
+   "title": "QA Automation Engineer",
+   "company": "ARKHO",
+   "location": "Remote (Worldwide)",
+   "source": "GetOnBoard",
+   "family": "qa",
+   "score": 80,
+   "salary": "",
+   "url": "https://www.getonbrd.com/jobs/qa-automation-engineer-arkho-remote",
+   "apply_email": "",
+   "posted": "2026-12-11",
+   "found": "2026-12-12",
+   "applicants": 34,
+   "summary": "Analítico/a, metódico/a y con atención al detalle. Autónomo/a, proactivo/a y con pensamiento crítico para identificar defectos y anticipar riesgos. Con capacidad para transformar requerimientos en escenarios de prueba efectivos. Colaborativo/a y con buenas habilidades de comunicación para trabajar con equipos multidisc",
    "curated": false
   },
   {
