@@ -1,23 +1,6 @@
 {
- "updated": "2026-12-14T03:06+00:00",
+ "updated": "2026-12-15T09:19+00:00",
  "jobs": [
-  {
-   "id": "d00152c2569d",
-   "title": "QA Engineer Intern (6 months)",
-   "company": "shifttechnology",
-   "location": "Remote",
-   "source": "Arbeitnow",
-   "family": "qa",
-   "score": 96,
-   "salary": "",
-   "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/qa-engineer-intern-6-months-333718",
-   "apply_email": "",
-   "posted": "2026-11-14",
-   "found": "2026-11-14",
-   "applicants": null,
-   "summary": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: arial, helvetica, sans-serif;&quot;&gt;Shift delivers AI agents that transform insurers&#39; most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that ha",
-   "curated": false
-  },
   {
    "id": "712756cbb055",
    "title": "Automation QA Engineer (QVAC) (100% remote)",
@@ -1334,6 +1317,23 @@
    "found": "2026-12-05",
    "applicants": null,
    "summary": "Important IT company At the Latin American level, growth requires: QA - Guidewire Job Responsibilities • Perform functional testing to validate application behavior and functionality.",
+   "curated": false
+  },
+  {
+   "id": "fcbedbed6c28",
+   "title": "Junior Supplier Quality Engineer (Remote, México) (Aguascalientes, MX)",
+   "company": "Capgemini Technology Services",
+   "location": "Mexico",
+   "source": "Himalayas",
+   "family": "qa",
+   "score": 62,
+   "salary": "",
+   "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/junior-supplier-quality-engineer-remote-mexico-aguascalientes-mx?utm_source=api",
+   "apply_email": "",
+   "posted": "2026-12-15",
+   "found": "2026-12-15",
+   "applicants": null,
+   "summary": "At Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world’s most innovative companies unleash their potential.",
    "curated": false
   },
   {
