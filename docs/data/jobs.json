@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:32+00:00",
+ "updated": "2026-12-16T20:44+00:00",
  "jobs": [
   {
    "id": "712756cbb055",
@@ -1409,6 +1409,23 @@
    ],
    "curated": true,
    "applicants": null
+  },
+  {
+   "id": "14c73c77741d",
+   "title": "Quality Assurance Engineer",
+   "company": "AgileEngine",
+   "location": "Colombia",
+   "source": "LinkedIn",
+   "family": "qa",
+   "score": 61,
+   "salary": "",
+   "url": "https://www.linkedin.com/jobs/view/4501830507",
+   "apply_email": "",
+   "posted": "2026-12-15",
+   "found": "2026-12-16",
+   "applicants": 42,
+   "summary": "About the Role We are looking for a Senior QA Engineer to run manual and automated regression, test UI, API, and security, and check database migrations for each release of a leading test management platform. This is an individual-contributor role with no direct reports. The mandatory requirements are Python and Pytest",
+   "curated": false
   },
   {
    "id": "2197e50ecc80",
