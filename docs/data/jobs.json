@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:18+00:00",
+ "updated": "2026-12-19T16:27+00:00",
  "jobs": [
   {
    "id": "712756cbb055",
@@ -1590,6 +1590,23 @@
    "curated": true
   },
   {
+   "id": "033b1f97ca46",
+   "title": "QA Automation Engineer (Backend)",
+   "company": "Ideasoft",
+   "location": "Remote",
+   "source": "Arbeitnow",
+   "family": "qa",
+   "score": 57,
+   "salary": "",
+   "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+   "apply_email": "",
+   "posted": "2026-12-19",
+   "found": "2026-12-19",
+   "applicants": null,
+   "summary": "<h1>About IdeaSoft</h1><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions.</em></p><p style=\"min-height:1.5em\"><em>Since 2016, we have been at the forefront of emerging tec",
+   "curated": false
+  },
+  {
    "id": "053ac327bdf5",
    "title": "Frontend Engineer (React+TypeScript)",
    "company": "Jobsity",
@@ -1755,6 +1772,23 @@
    "curated": true
   },
   {
+   "id": "b5eb2c48bf00",
+   "title": "Automatizador de Pruebas (QA) (Remoto)(Exp en Banca) K526",
+   "company": "Keppri",
+   "location": "Cochabamba, Cochabamba, Bolivia",
+   "source": "LinkedIn",
+   "family": "qa",
+   "score": 55,
+   "salary": "",
+   "url": "https://www.linkedin.com/jobs/view/4502072215",
+   "apply_email": "",
+   "posted": "2026-12-18",
+   "found": "2026-12-19",
+   "applicants": null,
+   "summary": "",
+   "curated": false
+  },
+  {
    "id": "adcdc227193c",
    "title": "Automatizador de Pruebas (QA) (Remoto)(Obligatorio: Experiencia en Banca)",
    "company": "Keppri",
@@ -1786,23 +1820,6 @@
    "found": "2026-11-25",
    "applicants": null,
    "summary": "",
-   "curated": false
-  },
-  {
-   "id": "6cf3e8e5fe9e",
-   "title": "Consultor(a) SQL  Soporte L2  Remoto",
-   "company": "Trabajo Remoto - Empleoverse 🌎",
-   "location": "Remote",
-   "source": "Telegram",
-   "family": "qa",
-   "score": 55,
-   "salary": "",
-   "url": "https://t.me/vacantesremotasempleoverse/1766",
-   "apply_email": "susana.barbosa-ramirez.ext@capgemini.com",
-   "posted": "2026-11-18",
-   "found": "2026-11-18",
-   "applicants": null,
-   "summary": "Consultor(a) SQL | Soporte L2 | Remoto 🇲🇽 ¿Tienes experiencia con SQL y te interesa desarrollarte en soporte de aplicaciones empresariales? ¡Esta oportunidad es para ti! 📍 Modalidad: 100% Remoto (indispensable radicar en México) 🕒 Horario: Operación 24/7 con rol de turnos 🎓 Escolaridad: Ingeniería en Sistemas, Ciencias",
    "curated": false
   },
   {
