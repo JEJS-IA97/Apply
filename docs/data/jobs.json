@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:27+00:00",
+ "updated": "2026-12-20T16:42+00:00",
  "jobs": [
   {
    "id": "712756cbb055",
@@ -665,23 +665,6 @@
     }
    ],
    "curated": true
-  },
-  {
-   "id": "970fcf8e6597",
-   "title": "BUSCAMOS DISEÑADOR/A FREELANCE  TRABAJO REMOTO",
-   "company": "Trabajo Remoto - Empleoverse 🌎",
-   "location": "Remote",
-   "source": "Telegram",
-   "family": "qa",
-   "score": 72,
-   "salary": "",
-   "url": "https://t.me/vacantesremotasempleoverse/1798",
-   "apply_email": "rrhh@leyvagroup.es",
-   "posted": "2026-11-19",
-   "found": "2026-11-19",
-   "applicants": null,
-   "summary": "🎨 ¡BUSCAMOS DISEÑADOR/A FREELANCE! | TRABAJO REMOTO ¿Te apasiona el diseño y tenés creatividad para desarrollar contenido visual para diferentes marcas? ¡Esta oportunidad puede ser para vos! En LeyvaGroup buscamos un/a diseñador/a freelance para trabajar con clientes pymes en España, creando piezas gráficas y contenido",
-   "curated": false
   },
   {
    "id": "b6973c9ece30",
@@ -1726,23 +1709,6 @@
    "curated": false
   },
   {
-   "id": "6c0f9634eed1",
-   "title": "My VA Support busca Desarrollador de Software Junior Full Stack con Java y React",
-   "company": "Vacantes Remotas | Trabajos Remotos",
-   "location": "Remote",
-   "source": "Telegram",
-   "family": "frontend",
-   "score": 56,
-   "salary": "",
-   "url": "https://www.vacantesremotas.com/vacantes/desarrollador-de-software-junior-full-stack-con-java-y-react",
-   "apply_email": "",
-   "posted": "2026-11-19",
-   "found": "2026-11-19",
-   "applicants": null,
-   "summary": "My VA Support busca Desarrollador de Software Junior Full Stack con Java y React ✅ 100% remoto para LATAM, con mentoría de desarrolladores con más trayectoria y oportunidad de asumir más responsabilidad mientras creces en una plataforma real en producción. Más info aquí ➡️ https://www.vacantesremotas.com/vacantes/desar",
-   "curated": false
-  },
-  {
    "title": "Content Creator / Community Manager",
    "company": "AQM (Arquimarkets)",
    "location": "Remoto (por confirmar)",
@@ -1770,6 +1736,23 @@
    "found": "2026-11-04",
    "applicants": null,
    "curated": true
+  },
+  {
+   "id": "282d04e0b029",
+   "title": "QA Testers wanted in Uruguay",
+   "company": "Tester Work",
+   "location": "Uruguay",
+   "source": "Himalayas",
+   "family": "qa",
+   "score": 55,
+   "salary": "",
+   "url": "https://himalayas.app/companies/tester-work/jobs/qa-testers-wanted-in-uruguay?utm_source=api",
+   "apply_email": "",
+   "posted": "2026-12-20",
+   "found": "2026-12-20",
+   "applicants": null,
+   "summary": "Tester Work provides access to exciting and rewarding project-based opportunities for freelancers.",
+   "curated": false
   },
   {
    "id": "b5eb2c48bf00",
