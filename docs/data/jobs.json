@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:46+00:00",
+ "updated": "2026-12-22T18:43+00:00",
  "jobs": [
   {
    "id": "712756cbb055",
@@ -667,6 +667,23 @@
    "curated": true
   },
   {
+   "id": "ef17ae8583c7",
+   "title": "Metabase is hiring CI Engineer 🔧 # javascript # typescript # cypress # cicd # docker # mysql # postgresql 🌎 Remote ⏰ Full-time 🏢 Metabase Jo",
+   "company": "",
+   "location": "Remote",
+   "source": "Mastodon",
+   "family": "qa",
+   "score": 72,
+   "salary": "",
+   "url": "https://mastodon.world/@jobsfordevelopers/117827984028558931",
+   "apply_email": "",
+   "posted": "2026-12-22",
+   "found": "2026-12-22",
+   "applicants": null,
+   "summary": "Metabase is hiring CI Engineer 🔧 # javascript # typescript # cypress # cicd # docker # mysql # postgresql 🌎 Remote ⏰ Full-time 🏢 Metabase Job details https:// jobsfordevelopers.com/jobs/ci- engineer-at-metabase-com-apr-21-2026-95ca03?utm_source=mastodon.world&utm_medium=social&utm_campaign=posting # jobalert # jobsearc",
+   "curated": false
+  },
+  {
    "id": "b6973c9ece30",
    "title": "QA Engineer (Automation and AI tooling)",
    "company": "Zipdev",
@@ -1008,23 +1025,6 @@
    "found": "2026-12-11",
    "applicants": null,
    "summary": "<h1>HELP US SHAPE THE FUTURE</h1><p style=\"min-height:1.5em\">There’s never been a more exciting time to join HL. We’re looking for a <strong>Software Engineer – Dealing Journeys</strong> to support our bold ambition to become the UK’s premier investment and savings platform, all in service of our purpose to help Britai",
-   "curated": false
-  },
-  {
-   "id": "903bb1f1b623",
-   "title": "Oportunidad para dar tus primeros pasos en Diseño UX/UI (Part-time  Remoto  USD)",
-   "company": "Trabajo Remoto - Empleoverse 🌎",
-   "location": "Remote",
-   "source": "Telegram",
-   "family": "qa",
-   "score": 66,
-   "salary": "",
-   "url": "https://www.halaxia.com/empleos/serendipia-consultora/practicante-disenador-ux-ui/29082",
-   "apply_email": "",
-   "posted": "2026-11-20",
-   "found": "2026-11-21",
-   "applicants": null,
-   "summary": "🚀 ¡Oportunidad para dar tus primeros pasos en Diseño UX/UI! (Part-time | Remoto | USD) 🎨💻 Desde Serendipia Consultora estamos buscando un/a Practicante de Diseño UX/UI para sumarse al equipo de una fintech regional de triple impacto (social y ambiental). 🌎✨ Si sos estudiante avanzado/a o recién graduado/a y tenés ganas",
    "curated": false
   },
   {
@@ -1672,23 +1672,6 @@
    "found": "2026-12-02",
    "applicants": null,
    "summary": "🚀 We’re Hiring: Founding Implementations Engineer | #LATAM | Full-Time Are you a hands-on problem solver who enjoys building technical solutions, working directly with customers, and exploring how AI can transform education? We're looking for a Founding Implementations Engineer to lead the deployment of AI-powered lear",
-   "curated": false
-  },
-  {
-   "id": "9a2b3da62b59",
-   "title": "UI Designer - Casual Games (Freelance Remote)",
-   "company": "SOFTGAMES",
-   "location": "Remote job",
-   "source": "Arbeitnow",
-   "family": "design",
-   "score": 57,
-   "salary": "",
-   "url": "https://www.arbeitnow.com/jobs/companies/softgames/ui-designer-casual-games-freelance-remote-berlin-403179",
-   "apply_email": "",
-   "posted": "2026-11-20",
-   "found": "2026-11-21",
-   "applicants": null,
-   "summary": "<p><span style=\"color:#000000\">We’re looking for a </span><strong><span style=\"color:#000000\">UI designer</span></strong><span style=\"color:#000000\"> who loves casual games. You know what makes a game feel intuitive and fun to play, and you can turn that into clean, good-looking UI. You’ll be assisting the SOHO Art tea",
    "curated": false
   },
   {
