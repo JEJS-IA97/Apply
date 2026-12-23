@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:43+00:00",
+ "updated": "2026-12-23T18:36+00:00",
  "jobs": [
   {
    "id": "712756cbb055",
@@ -1377,6 +1377,23 @@
    "applicants": null
   },
   {
+   "id": "13a7daf63813",
+   "title": "Software Engineer in Test (f/m/d)",
+   "company": "Think Cell",
+   "location": "Remote",
+   "source": "Arbeitnow",
+   "family": "qa",
+   "score": 61,
+   "salary": "",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-cell/software-engineer-in-test-50042",
+   "apply_email": "",
+   "posted": "2026-12-22",
+   "found": "2026-12-23",
+   "applicants": null,
+   "summary": "&lt;p&gt;&lt;strong&gt;What you will do&lt;/strong&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;thinkcell provides graphics software that performs most of the painstaking work of creating data-driven slides for professional Excel and PowerPoint users. As a Test Automation Engineer, you wi",
+   "curated": false
+  },
+  {
    "id": "14c73c77741d",
    "title": "Quality Assurance Engineer",
    "company": "AgileEngine",
@@ -1481,6 +1498,23 @@
    "applicants": null
   },
   {
+   "id": "236c276eb47d",
+   "title": "🚀 New Remote Role | 🌍 Remote (LATAM) 💼 Full Stack AI Engineer @ Enumerate ✨ Software engineering role, built around Python, JavaScript, Reac",
+   "company": "",
+   "location": "Remote",
+   "source": "Mastodon",
+   "family": "frontend",
+   "score": 59,
+   "salary": "",
+   "url": "https://mastodon.social/@asyncjobs/117836639342834460",
+   "apply_email": "",
+   "posted": "2026-12-23",
+   "found": "2026-12-23",
+   "applicants": null,
+   "summary": "🚀 New Remote Role | 🌍 Remote (LATAM) 💼 Full Stack AI Engineer @ Enumerate ✨ Software engineering role, built around Python, JavaScript, React. Role brief & direct application 👇 https:// znexta.com/asyncjobs/job.php?i d=2808 # RemoteJobs # TechJobs # Python # Hiring",
+   "curated": false
+  },
+  {
    "id": "b325f9ed1b6b",
    "title": "Canadian job & contract leads (any duration), I'm not affiliated with any of these companies: University of British Columbia is hiring a ful",
    "company": "",
@@ -1525,6 +1559,23 @@
    ],
    "curated": true,
    "applicants": 30
+  },
+  {
+   "id": "19ddf86fa75c",
+   "title": "Product Designer (UI/UX)",
+   "company": "Bjak",
+   "location": "Switzerland",
+   "source": "Arbeitnow",
+   "family": "design",
+   "score": 58,
+   "salary": "",
+   "url": "https://www.arbeitnow.ch/jobs/companies/bjak/product-designer-ui-ux-zurich-277695",
+   "apply_email": "",
+   "posted": "2026-12-23",
+   "found": "2026-12-23",
+   "applicants": null,
+   "summary": "<h1><strong>About BJAK</strong></h1><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible ",
+   "curated": false
   },
   {
    "id": "a168569dc18e",
@@ -1719,6 +1770,23 @@
    "found": "2026-11-04",
    "applicants": null,
    "curated": true
+  },
+  {
+   "id": "aa04fde154fc",
+   "title": "QA Automation Engineer",
+   "company": "Interfell",
+   "location": "Latin America",
+   "source": "LinkedIn",
+   "family": "qa",
+   "score": 55,
+   "salary": "",
+   "url": "https://www.linkedin.com/jobs/view/4503827868",
+   "apply_email": "",
+   "posted": "2026-12-23",
+   "found": "2026-12-23",
+   "applicants": null,
+   "summary": "",
+   "curated": false
   },
   {
    "id": "282d04e0b029",
