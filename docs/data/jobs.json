@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:42+00:00",
+ "updated": "2026-12-28T21:59+00:00",
  "jobs": [
   {
    "id": "712756cbb055",
@@ -120,6 +120,23 @@
    "found": "2026-12-03",
    "applicants": 26,
    "summary": "Company Overview At Bridgenext, we engineer Growth Operating Systems. Most enterprises have spent millions on their revenue stack and still aren't seeing the growth they expected.They have tools that function, but no system that wins. We help growth-hungry companies close that gap by turning fragmented platforms, siloe",
+   "curated": false
+  },
+  {
+   "id": "7103f1ab45ea",
+   "title": "Quality Assurance Automation Engineer",
+   "company": "System One",
+   "location": "McLean, Virginia",
+   "source": "WeWorkRemotely",
+   "family": "qa",
+   "score": 84,
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/system-one-quality-assurance-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "apply_email": "",
+   "posted": "2026-12-28",
+   "found": "2026-12-28",
+   "applicants": null,
+   "summary": "Headquarters: McLean, Virginia Job Description Job Description Job Title: Quality Assurance Automation Engineer Work Model: Remote Security Clearance: Public Trust Responsibilities Develop, maintain, and execute automated test scripts to validate application functionality, user workflows, and regression scenarios. Supp",
    "curated": false
   },
   {
