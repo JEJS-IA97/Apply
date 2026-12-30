@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:33+00:00",
+ "updated": "2026-12-30T18:58+00:00",
  "jobs": [
   {
    "id": "712756cbb055",
@@ -1392,6 +1392,23 @@
    ],
    "curated": true,
    "applicants": null
+  },
+  {
+   "id": "7d0895574efa",
+   "title": "Software Engineer in Test (f/m/d)",
+   "company": "thinkcellsoftware",
+   "location": "Remote",
+   "source": "Arbeitnow",
+   "family": "qa",
+   "score": 61,
+   "salary": "",
+   "url": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-191783",
+   "apply_email": "",
+   "posted": "2026-12-29",
+   "found": "2026-12-30",
+   "applicants": null,
+   "summary": "&lt;p&gt;&lt;strong&gt;What you will do&lt;/strong&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;thinkcell provides graphics software that performs most of the painstaking work of creating data-driven slides for professional Excel and PowerPoint users. As a Test Automation Engineer, you wi",
+   "curated": false
   },
   {
    "id": "13a7daf63813",
