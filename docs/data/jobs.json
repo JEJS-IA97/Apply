@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:58+00:00",
+ "updated": "2026-12-31T19:22+00:00",
  "jobs": [
   {
    "id": "712756cbb055",
@@ -1656,6 +1656,23 @@
    "found": "2026-11-04",
    "applicants": null,
    "curated": true
+  },
+  {
+   "id": "5a2a2338cbe3",
+   "title": "Audio Quality Assurance Reviewer - Spanish (Argentina)",
+   "company": "TransPerfect",
+   "location": "Argentina",
+   "source": "Himalayas",
+   "family": "qa",
+   "score": 57,
+   "salary": "",
+   "url": "https://himalayas.app/companies/transperfect/jobs/audio-quality-assurance-reviewer-spanish-argentina?utm_source=api",
+   "apply_email": "",
+   "posted": "2026-12-31",
+   "found": "2026-12-31",
+   "applicants": null,
+   "summary": "• Work Location: Remote in Argentina • Estimated Workload: 13 hours • Engagement Model: Independent Contractor/Freelance • Estimated Project Duration: 2 weeks, with the possibility of extension • Estimated Start Date: To be confirmed, likely after the holidays.",
+   "curated": false
   },
   {
    "id": "033b1f97ca46",
