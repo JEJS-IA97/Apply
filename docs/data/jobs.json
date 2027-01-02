@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:20+00:00",
+ "updated": "2027-01-02T17:48+00:00",
  "jobs": [
   {
    "id": "712756cbb055",
@@ -1760,23 +1760,6 @@
    "curated": false
   },
   {
-   "id": "f763d0cb1f7c",
-   "title": "Were Hiring: Founding Implementations Engineer  LATAM  Full-Time",
-   "company": "Ofertas para Devs en Colombia",
-   "location": "Remote",
-   "source": "Telegram",
-   "family": "qa",
-   "score": 57,
-   "salary": "",
-   "url": "https://t.me/remotejobscol/5900",
-   "apply_email": "maria@goldmediatech.com",
-   "posted": "2026-12-01",
-   "found": "2026-12-02",
-   "applicants": null,
-   "summary": "🚀 We’re Hiring: Founding Implementations Engineer | #LATAM | Full-Time Are you a hands-on problem solver who enjoys building technical solutions, working directly with customers, and exploring how AI can transform education? We're looking for a Founding Implementations Engineer to lead the deployment of AI-powered lear",
-   "curated": false
-  },
-  {
    "id": "9257fbcec5c7",
    "title": "QA Engineer",
    "company": "nice",
@@ -1821,6 +1804,23 @@
    "found": "2026-11-04",
    "applicants": null,
    "curated": true
+  },
+  {
+   "id": "f24bedf1ca05",
+   "title": "Salesforce QA/Tester Sr",
+   "company": "Stefanini",
+   "location": "Honduras",
+   "source": "Himalayas",
+   "family": "qa",
+   "score": 55,
+   "salary": "",
+   "url": "https://himalayas.app/companies/stefanini/jobs/salesforce-qa-tester-sr?utm_source=api",
+   "apply_email": "",
+   "posted": "2027-01-02",
+   "found": "2027-01-02",
+   "applicants": null,
+   "summary": "¡Sé parte de Stefanini! En Stefanini somos más de 30.",
+   "curated": false
   },
   {
    "id": "aa04fde154fc",
